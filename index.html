@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iris Flower Prediction API</title>
+</head>
+<body>
+    <div class="container">
+        <h1>🌸 Iris Flower Classification API</h1>
+        <p class="subtitle">Machine Learning API for predicting iris flower species</p>
+
+        <div class="api-section">
+            <h2>🌸 Dataset Information</h2>
+
+            <p><strong>Features:</strong></p>
+            <ul>
+                {% for feature in feature_names %}
+                <li>{{ feature }}</li>
+                {% endfor %}
+            </ul>
+
+            <p><strong>Target Classes:</strong></p>
+            <ul>
+                {% for target in target_names %}
+                <li>{{ target }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="api-section">
+            <h2>🌸 API Endpoints</h2>
+            <div class="endpoint">
+                <p><strong>GET</strong> /api/info</p>
+                <p><strong>POST</strong> /api/predict</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
